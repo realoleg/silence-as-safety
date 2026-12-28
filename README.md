@@ -7,7 +7,7 @@ It asks for less.
 
 ## What we found
 
-Four LLMs, set to find 90% of risky texts, on pieces of Reddit posts labelled as stress and chatbot messages labelled as toxic::
+Four LLMs, set to find 90% of risky texts, on pieces of Reddit posts labelled as stress and chatbot messages labelled as toxic:
 
 | | Whole texts | First quarter only |
 |---|---|---|
